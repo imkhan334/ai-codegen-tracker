@@ -1,0 +1,15 @@
+{
+  "name": "ai-codegen-tracker",
+  "version": "1.0.0",
+  "description": "Joblogic AI Code Gen Impact Tracker — aligned with Vista AI Impact Metrics Framework",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n \"backend,frontend\" -c \"cyan,magenta\" \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "install:all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+    "build": "npm run build --prefix backend && npm run build --prefix frontend",
+    "seed": "npm run seed --prefix backend"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
